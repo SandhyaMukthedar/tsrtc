@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>TSRTC General Bus Pass Application</title>
+</head>
+<body>
+
+  <img src="./images/tsrtc.jpeg" width="1100" height="150"><br><br>
+
+  <form action="submit.html" method="get">
+
+    <fieldset>
+      <legend>Applicant Details</legend>
+      <table cellspacing="15">
+        <tr>
+          <td><label for="name">Name <sup><font color="red">*</font></sup></label></td>
+          <td><input type="text" id="name" name="name" maxlength="20" required></td>
+          <td><label for="fname">Father’s / Guardian’s Name <sup><font color="red">*</font></sup></label></td>
+          <td><input type="text" id="fname" name="fatherName" required></td>
+        </tr>
+        <tr>
+          <td><label for="dob">Date of Birth <sup><font color="red">*</font></sup></label></td>
+          <td><input type="date" id="dob" name="dob" required></td>
+          <td><label>Gender <sup><font color="red">*</font></sup></label></td>
+          <td>
+            <input type="radio" id="female" name="gender" value="Female" required>
+            <label for="female">Female</label>
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="male">Male</label>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="aadhaar">Aadhaar No</label></td>
+          <td><input type="text" id="aadhaar" name="aadhaar" maxlength="12"></td>
+          <td><label for="email">E-mail Id <sup><font color="red">*</font></sup></label></td>
+          <td><input type="email" id="email" name="email" required></td>
+        </tr>
+        <tr>
+          <td><label for="whatsapp">WhatsApp No <sup><font color="red">*</font></sup></label></td>
+          <td><input type="tel" id="whatsapp" name="whatsapp" required></td>
+          <td><label for="photo">Photo <sup><font color="red">*</font></sup></label></td>
+          <td><input type="file" id="photo" name="photo" required></td>
+        </tr>
+      </table>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend>Residential Address Details</legend>
+      <table cellspacing="15">
+        <tr>
+          <td><label for="address">Applicant’s Address <sup><font color="red">*</font></sup></label></td>
+          <td><textarea id="address" name="address" maxlength="20" required></textarea></td>
+          <td><label for="district">District <sup><font color="red">*</font></sup></label></td>
+          <td>
+            <select id="district" name="district" required>
+              <option value="">--Select--</option>
+              <option>Hyderabad</option>
+              <option>Medchal</option>
+              <option>Rangareddy</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="mandal">Mandal <sup><font color="red">*</font></sup></label></td>
+          <td>
+            <select id="mandal" name="mandal" required>
+              <option value="">--Select--</option>
+              <option>Hyderabad</option>
+              <option>Nampally</option>
+              <option>Amberpet</option>
+            </select>
+          </td>
+          <td><label for="village">Village <sup><font color="red">*</font></sup></label></td>
+          <td>
+            <select id="village" name="village" required>
+              <option value="">--Select--</option>
+              <option>Hyderabad</option>
+              <option>Kondapur</option>
+              <option>Madhapur</option>
+              <option>Begumpet</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="pincode">Pincode <sup><font color="red">*</font></sup></label></td>
+          <td><input type="text" id="pincode" name="pincode" required></td>
+        </tr>
+      </table>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend>Pass Type Details</legend>
+      <table cellspacing="15">
+        <tr>
+          <td><label for="city">City <sup><font color="red">*</font></sup></label></td>
+          <td>
+            <select id="city" name="city" required>
+              <option value="">--Select--</option>
+              <option>Hyderabad</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="passtype">Pass Type <sup><font color="red">*</font></sup></label></td>
+          <td>
+            <select id="passtype" name="passtype" required>
+              <option value="">--Select--</option>
+              <option>General</option>
+              <option>Monthly</option>
+              <option>Quarterly</option>
+            </select>
+          </td>
+        </tr>
+      </table>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend>Mode of Payment & Pass Collection</legend>
+      <table cellspacing="15">
+        <tr>
+          <td><label for="paymode">Payment Mode <sup><font color="red">*</font></sup></label></td>
+          <td>
+            <select id="paymode" name="paymode" required>
+              <option value="">--Select--</option>
+              <option>Online</option>
+              <option>Cash</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="delivery">Pass Delivery Mode <sup><font color="red">*</font></sup></label></td>
+          <td>
+            <select id="delivery" name="delivery" required>
+              <option value="">--Select--</option>
+              <option>Collect at Center</option>
+              <option>Home Delivery</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="center">Collection Center <sup><font color="red">*</font></sup></label></td>
+          <td>
+            <select id="center" name="center" required>
+              <option value="">--Select--</option>
+              <option>Koti</option>
+              <option>Secunderabad</option>
+              <option>L.B. Nagar</option>
+            </select>
+          </td>
+        </tr>
+      </table>
+    </fieldset>
+
+    <br>
+
+    <center>
+      <img src="./images/captcha.jpeg" width="200" height="50"><br>
+      <input type="text" name="captcha"><br><br>
+      <input type="submit" value="Submit">
+    </center>
+
+  </form>
+
+</body>
+</html>
